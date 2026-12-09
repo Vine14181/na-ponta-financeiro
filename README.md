@@ -22,7 +22,7 @@ python main.py
 
 1. Crie uma planilha no Google Sheets → Extensões → Apps Script.
 2. Cole o conteúdo de `apps_script.gs`. Gere um token com a função `gerarToken`
-   (ou qualquer string aleatória longa) e defina-o em `const TOKEN` — o mesmo
+   (ou qualquer string aleatória longa) e defina-o em `const TOKEN`. O mesmo
    valor vai no app. O repositório não inclui nenhum token; cada pessoa cria o seu.
 3. Rode a função `configurar` uma vez (autorize com sua conta).
 4. Implante como App da Web (executar como você; acesso: qualquer pessoa) e copie a URL `/exec`.
